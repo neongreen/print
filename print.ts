@@ -20,7 +20,9 @@ import { type Selector } from "https://esm.sh/cash-dom@8.1.5/dist/cash.d.ts"
 
   a.title = a.title || a.siteName || ""
 
-  document.documentElement.innerHTML = `<head><meta charset=utf-8>
+  document.documentElement.replaceWith(document.createElement("html"))
+  document.documentElement.innerHTML = `
+<head><meta charset=utf-8>
 <link rel="stylesheet" href="https://esm.sh/@shoelace-style/shoelace@2.20.1/cdn/themes/light.css">
 <style>
 body{font-family:system-ui,-apple-system,BlinkMacSystemFont,sans-serif;line-height:1.5}
@@ -40,6 +42,7 @@ main{
 .keepP p{break-inside:avoid}
 @media print{sl-card{display:none}}
 </style></head>
+
 <body x-data="{fs:16,pad:16,iw:30,bind:10,kp:true}" x-bind:style="'--fs:'+fs+'px;--pad:'+pad+'px;--imgw:'+iw+'%;--bind:'+bind+'mm'">
 <div style="max-width:44rem;margin:0 auto;padding:var(--pad)">
 <sl-card style="position:sticky;top:0">
