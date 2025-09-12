@@ -1,0 +1,247 @@
+{
+  "version": "5",
+  "specifiers": {
+    "npm:@mozilla/readability@0.5.0": "0.5.0",
+    "npm:@shoelace-style/shoelace@2.20.1": "2.20.1",
+    "npm:alpinejs@3.15.0": "3.15.0",
+    "npm:cash-dom@8.1.5": "8.1.5",
+    "npm:dompurify@3.1.6": "3.1.6"
+  },
+  "npm": {
+    "@ctrl/tinycolor@4.1.0": {
+      "integrity": "sha512-WyOx8cJQ+FQus4Mm4uPIZA64gbk3Wxh0so5Lcii0aJifqwoVOlfFtorjLE0Hen4OYyHZMXDWqMmaQemBhgxFRQ=="
+    },
+    "@floating-ui/core@1.7.3": {
+      "integrity": "sha512-sGnvb5dmrJaKEZ+LDIpguvdX3bDlEllmv4/ClQ9awcmCZrlx5jQyyMWFM5kBI+EyNOCDDiKk8il0zeuX3Zlg/w==",
+      "dependencies": [
+        "@floating-ui/utils"
+      ]
+    },
+    "@floating-ui/dom@1.7.4": {
+      "integrity": "sha512-OOchDgh4F2CchOX94cRVqhvy7b3AFb+/rQXyswmzmGakRfkMgoWVjfnLWkRirfLEfuD4ysVW16eXzwt3jHIzKA==",
+      "dependencies": [
+        "@floating-ui/core",
+        "@floating-ui/utils"
+      ]
+    },
+    "@floating-ui/utils@0.2.10": {
+      "integrity": "sha512-aGTxbpbg8/b5JfU1HXSrbH3wXZuLPJcNEcZQFMxLs3oSzgtVu6nFPkbbGGUvBcUjKV2YyB9Wxxabo+HEH9tcRQ=="
+    },
+    "@lit-labs/ssr-dom-shim@1.4.0": {
+      "integrity": "sha512-ficsEARKnmmW5njugNYKipTm4SFnbik7CXtoencDZzmzo/dQ+2Q0bgkzJuoJP20Aj0F+izzJjOqsnkd6F/o1bw=="
+    },
+    "@lit/react@1.0.8_@types+react@19.1.12": {
+      "integrity": "sha512-p2+YcF+JE67SRX3mMlJ1TKCSTsgyOVdAwd/nxp3NuV1+Cb6MWALbN6nT7Ld4tpmYofcE5kcaSY1YBB9erY+6fw==",
+      "dependencies": [
+        "@types/react"
+      ]
+    },
+    "@lit/reactive-element@2.1.1": {
+      "integrity": "sha512-N+dm5PAYdQ8e6UlywyyrgI2t++wFGXfHx+dSJ1oBrg6FAxUj40jId++EaRm80MKX5JnlH1sBsyZ5h0bcZKemCg==",
+      "dependencies": [
+        "@lit-labs/ssr-dom-shim"
+      ]
+    },
+    "@mozilla/readability@0.5.0": {
+      "integrity": "sha512-Z+CZ3QaosfFaTqvhQsIktyGrjFjSC0Fa4EMph4mqKnWhmyoGICsV/8QK+8HpXut6zV7zwfWwqDmEjtk1Qf6EgQ=="
+    },
+    "@shoelace-style/animations@1.2.0": {
+      "integrity": "sha512-avvo1xxkLbv2dgtabdewBbqcJfV0e0zCwFqkPMnHFGbJbBHorRFfMAHh1NG9ymmXn0jW95ibUVH03E1NYXD6Gw=="
+    },
+    "@shoelace-style/localize@3.2.1": {
+      "integrity": "sha512-r4C9C/5kSfMBIr0D9imvpRdCNXtUNgyYThc4YlS6K5Hchv1UyxNQ9mxwj+BTRH2i1Neits260sR3OjKMnplsFA=="
+    },
+    "@shoelace-style/shoelace@2.20.1": {
+      "integrity": "sha512-FSghU95jZPGbwr/mybVvk66qRZYpx5FkXL+vLNpy1Vp8UsdwSxXjIHE3fsvMbKWTKi9UFfewHTkc5e7jAqRYoQ==",
+      "dependencies": [
+        "@ctrl/tinycolor",
+        "@floating-ui/dom",
+        "@lit/react",
+        "@shoelace-style/animations",
+        "@shoelace-style/localize",
+        "composed-offset-position",
+        "lit",
+        "qr-creator"
+      ]
+    },
+    "@types/react@19.1.12": {
+      "integrity": "sha512-cMoR+FoAf/Jyq6+Df2/Z41jISvGZZ2eTlnsaJRptmZ76Caldwy1odD4xTr/gNV9VLj0AWgg/nmkevIyUfIIq5w==",
+      "dependencies": [
+        "csstype"
+      ]
+    },
+    "@types/trusted-types@2.0.7": {
+      "integrity": "sha512-ScaPdn1dQczgbl0QFTeTOmVHFULt394XJgOQNoyVhZ6r2vLnMLJfBPd53SB52T/3G36VI1/g2MZaX0cwDuXsfw=="
+    },
+    "@vue/reactivity@3.1.5": {
+      "integrity": "sha512-1tdfLmNjWG6t/CsPldh+foumYFo3cpyCHgBYQ34ylaMsJ+SNHQ1kApMIa8jN+i593zQuaw3AdWH0nJTARzCFhg==",
+      "dependencies": [
+        "@vue/shared"
+      ]
+    },
+    "@vue/shared@3.1.5": {
+      "integrity": "sha512-oJ4F3TnvpXaQwZJNF3ZK+kLPHKarDmJjJ6jyzVNDKH9md1dptjC7lWR//jrGuLdek/U6iltWxqAnYOu8gCiOvA=="
+    },
+    "alpinejs@3.15.0": {
+      "integrity": "sha512-lpokA5okCF1BKh10LG8YjqhfpxyHBk4gE7boIgVHltJzYoM7O9nK3M7VlntLEJGsVmu7U/RzUWajmHREGT38Eg==",
+      "dependencies": [
+        "@vue/reactivity"
+      ]
+    },
+    "cash-dom@8.1.5": {
+      "integrity": "sha512-/BS05CfzyHR5xT2ksKj1sDLPaOv5rSmIwoGxNgdKwUtnIuiJ5neMxVEmZxvfyJiSjGbOMD0Lwe+9v+fszDqHew=="
+    },
+    "composed-offset-position@0.0.6_@floating-ui+utils@0.2.10": {
+      "integrity": "sha512-Q7dLompI6lUwd7LWyIcP66r4WcS9u7AL2h8HaeipiRfCRPLMWqRx8fYsjb4OHi6UQFifO7XtNC2IlEJ1ozIFxw==",
+      "dependencies": [
+        "@floating-ui/utils"
+      ]
+    },
+    "csstype@3.1.3": {
+      "integrity": "sha512-M1uQkMl8rQK/szD0LNhtqxIPLpimGm8sOBwU7lLnCpSbTyY3yeU1Vc7l4KT5zT4s/yOxHH5O7tIuuLOCnLADRw=="
+    },
+    "dompurify@3.1.6": {
+      "integrity": "sha512-cTOAhc36AalkjtBpfG6O8JimdTMWNXjiePT2xQH/ppBGi/4uIpmj8eKyIkMJErXWARyINV/sB38yf8JCLF5pbQ=="
+    },
+    "lit-element@4.2.1": {
+      "integrity": "sha512-WGAWRGzirAgyphK2urmYOV72tlvnxw7YfyLDgQ+OZnM9vQQBQnumQ7jUJe6unEzwGU3ahFOjuz1iz1jjrpCPuw==",
+      "dependencies": [
+        "@lit-labs/ssr-dom-shim",
+        "@lit/reactive-element",
+        "lit-html"
+      ]
+    },
+    "lit-html@3.3.1": {
+      "integrity": "sha512-S9hbyDu/vs1qNrithiNyeyv64c9yqiW9l+DBgI18fL+MTvOtWoFR0FWiyq1TxaYef5wNlpEmzlXoBlZEO+WjoA==",
+      "dependencies": [
+        "@types/trusted-types"
+      ]
+    },
+    "lit@3.3.1": {
+      "integrity": "sha512-Ksr/8L3PTapbdXJCk+EJVB78jDodUMaP54gD24W186zGRARvwrsPfS60wae/SSCTCNZVPd1chXqio1qHQmu4NA==",
+      "dependencies": [
+        "@lit/reactive-element",
+        "lit-element",
+        "lit-html"
+      ]
+    },
+    "qr-creator@1.0.0": {
+      "integrity": "sha512-C0cqfbS1P5hfqN4NhsYsUXePlk9BO+a45bAQ3xLYjBL3bOIFzoVEjs79Fado9u9BPBD3buHi3+vY+C8tHh4qMQ=="
+    }
+  },
+  "redirects": {
+    "https://esm.sh/@types/alpinejs@~3.13.11/index.d.ts": "https://esm.sh/@types/alpinejs@3.13.11/index.d.ts"
+  },
+  "remote": {
+    "https://esm.sh/@ctrl/tinycolor@4.1.0/es2022/tinycolor.mjs": "7cb04e5b62f278d0858517917ca7cdadca7a6723b801edeb97ff37fbdd8ec6e8",
+    "https://esm.sh/@ctrl/tinycolor@^4.1.0?target=es2022": "8c7d89ed7230701cce5991d8990db2aafee4d931a1d7b99197b29604aa321baf",
+    "https://esm.sh/@floating-ui/core@1.7.3/es2022/core.mjs": "b67563122de50c10bb88a2b11e4e6b616875d80019c0c3e1f09acfffea64bf1c",
+    "https://esm.sh/@floating-ui/core@^1.7.3?target=es2022": "39a2eef91ee682fc16d43e5bcc1742d1cedc3328c2d97760f9999929a4a914bb",
+    "https://esm.sh/@floating-ui/dom@1.7.4/es2022/dom.mjs": "d51e83151e43b96b3a045a218808f01f3e0b6a23350639e272fc93148c4cc2a9",
+    "https://esm.sh/@floating-ui/dom@^1.6.12?target=es2022": "e4304968511fb56d46601e4347acbc7a50950f7aa6b446058953d2b58ea3da71",
+    "https://esm.sh/@floating-ui/utils@0.2.10/es2022/dom.mjs": "0bb92f0ba21632f6d080e23abfdb78edc0d90833e9d517e0e3441ebe0ddb6dca",
+    "https://esm.sh/@floating-ui/utils@0.2.10/es2022/utils.mjs": "45af65e6512b3ed6ac36c7bf7b9aabf5a515278b1d19501a158d3a881157a2eb",
+    "https://esm.sh/@floating-ui/utils@^0.2.10/dom?target=es2022": "5cb7e38db261fb8730c5a98fd7823996f7f9f9901e9d8d9cea5ed1519478269d",
+    "https://esm.sh/@floating-ui/utils@^0.2.10?target=es2022": "765fd72b4883afca45083693390ff2af26eea34470f928311425325de535eaa6",
+    "https://esm.sh/@floating-ui/utils@^0.2.5/dom?target=es2022": "5cb7e38db261fb8730c5a98fd7823996f7f9f9901e9d8d9cea5ed1519478269d",
+    "https://esm.sh/@lit/reactive-element@2.1.1/es2022/css-tag.mjs": "237c3894a99c57733f380af0dbb14dd3833889bb8df5465a3973b6eb3997a602",
+    "https://esm.sh/@lit/reactive-element@2.1.1/es2022/decorators/base.mjs": "ea1af4354d7028cc94c6c64293b32648013b8bb6960f843f6fc48e70d824dc95",
+    "https://esm.sh/@lit/reactive-element@2.1.1/es2022/decorators/custom-element.mjs": "54d3ab65cda71d72a6aea9394334711a89d04cb1911c47205762b378d3d18296",
+    "https://esm.sh/@lit/reactive-element@2.1.1/es2022/decorators/event-options.mjs": "288f28d1789fcc7ed1d3aded66a8dcb497b6b0c6680121f4144ee9462c0d3e68",
+    "https://esm.sh/@lit/reactive-element@2.1.1/es2022/decorators/property.mjs": "be19f464c679f386edecb59d3928ca86779d943a8f6ef9bb4a9cbfcacdb4dc8c",
+    "https://esm.sh/@lit/reactive-element@2.1.1/es2022/decorators/query-all.mjs": "5617495cfda48439c57280e3f8b80cd5d360c5cba72e526002d14d64da16ba4a",
+    "https://esm.sh/@lit/reactive-element@2.1.1/es2022/decorators/query-assigned-elements.mjs": "08a3690473d94c42c5a0be68e22cf40872eb994977b74f54e7092f502ac793ad",
+    "https://esm.sh/@lit/reactive-element@2.1.1/es2022/decorators/query-assigned-nodes.mjs": "65c96dae433e9737e4054ada71e88d8566a50241f18aa159eeae44db68216361",
+    "https://esm.sh/@lit/reactive-element@2.1.1/es2022/decorators/query-async.mjs": "dbd325a4cfea2cebb9b06fd256187a3b7c7c940409ead699f8c5c968da0c6c07",
+    "https://esm.sh/@lit/reactive-element@2.1.1/es2022/decorators/query.mjs": "fef6ab735ee813ff10316ab90e5d7b065ce48c6cbd4487c16286aee65ec54dbe",
+    "https://esm.sh/@lit/reactive-element@2.1.1/es2022/decorators/state.mjs": "1199b107e6ccc4ad9471a78d4c748fb9e0f0bf9b6ee79a80452ad00febe4517a",
+    "https://esm.sh/@lit/reactive-element@2.1.1/es2022/reactive-element.mjs": "61c79e1858471934f822f9da4ed64ff1236c58c9d09a4a45c636f620ccd05319",
+    "https://esm.sh/@lit/reactive-element@^2.1.0/decorators/custom-element?target=es2022": "bb07a091e95c36687df36d781da0a7a3726a19ffbeb178d2bc07c9ac7e8dc0e9",
+    "https://esm.sh/@lit/reactive-element@^2.1.0/decorators/event-options?target=es2022": "ceaa5fb819a0ead6dacfac703438082e2f7abd349f9ed584aba2ad1e291e5577",
+    "https://esm.sh/@lit/reactive-element@^2.1.0/decorators/property?target=es2022": "54f8b0d2d70955dd6229878b1a34e215cd1494d3e0e091615a689aaec2038c42",
+    "https://esm.sh/@lit/reactive-element@^2.1.0/decorators/query-all?target=es2022": "bc5a17bd8745b1bae9b497cf7d42363b0bfe8eeae6f3bfd67864d31af4648fd8",
+    "https://esm.sh/@lit/reactive-element@^2.1.0/decorators/query-assigned-elements?target=es2022": "cfb29ef7d2cdda0f5fb98dc2d99750e2af186e0eff09f9571b7e3a2d216411fb",
+    "https://esm.sh/@lit/reactive-element@^2.1.0/decorators/query-assigned-nodes?target=es2022": "a6110a474212d5551620f33ffc7174d5f2555fe245a7d9f649d207d5acae315f",
+    "https://esm.sh/@lit/reactive-element@^2.1.0/decorators/query-async?target=es2022": "7f1794aae5ca97428104839e8a033b14e100a8946d9b1483fe0c9c8b63c478cd",
+    "https://esm.sh/@lit/reactive-element@^2.1.0/decorators/query?target=es2022": "7e62cdb96c697274c7b58cd78ebe60f9e9410472e269135bb71eb009568cd942",
+    "https://esm.sh/@lit/reactive-element@^2.1.0/decorators/state?target=es2022": "3d9a90738638a3cb70bd3119a116e0e378248bd9be73baa509d0239f0e2e84b1",
+    "https://esm.sh/@lit/reactive-element@^2.1.0?target=es2022": "ce3ac566ac4b4035633951f1689b158eb7db1321261b18184950cb22306256d7",
+    "https://esm.sh/@mozilla/readability@0.5.0": "cb9cf10e40682047a101d7a87f6674f9a3095f5b097617df2b8e23afcfe15173",
+    "https://esm.sh/@mozilla/readability@0.5.0/denonext/readability.mjs": "3a260331b4145a1466bfcdb1e24d3646959f819f520c8d9026f62922e441af89",
+    "https://esm.sh/@shoelace-style/animations@1.2.0/es2022/animations.mjs": "bbf1b87e2d72ff3955eee2618441178d4e440db048d29b6c0f3d0fdb8102946e",
+    "https://esm.sh/@shoelace-style/animations@^1.2.0?target=es2022": "d586ba9743979768ba0b66714befa44040f3108afddc7f868f0811001905990d",
+    "https://esm.sh/@shoelace-style/localize@3.2.1/es2022/localize.mjs": "f71448a3b9adbdaebad7a93c2cd4fc632b3fba7b244175a2b028915debce3d5f",
+    "https://esm.sh/@shoelace-style/localize@^3.2.1?target=es2022": "1d045bbc43f005d27ec53a9570b3a869f387b35b7519211447f2a367c9866a41",
+    "https://esm.sh/@shoelace-style/shoelace@2.20.1/dist/shoelace.js": "c228d04c72680cb001d1ae8d554bb6abf2eea1f8928e69878a0f1f7fa45064c7",
+    "https://esm.sh/@shoelace-style/shoelace@2.20.1/es2022/shoelace.mjs": "8503351b8fb395ecb28c443af012da8cbc89f2b6db5ff0e737a3d6b0ff719f4d",
+    "https://esm.sh/@types/trusted-types@2.0.7/lib/index.js": "fabf6997a3adf11e45d11e3c4d58d0634ab98f9d72f3116f3694123818ccd457",
+    "https://esm.sh/alpinejs@3.15.0": "5db50b62a6f453e7e3993f52fed280ca89e485fccaac41cfdfbc110c1051f9c8",
+    "https://esm.sh/alpinejs@3.15.0/denonext/alpinejs.mjs": "2fc5db777927164955f76b87cf1745dcd8091adf5fc0f38022b4bd3ca2575b2d",
+    "https://esm.sh/alpinejs@3.15.0/dist/cdn.min.js": "853e227ff4c2a889fae1b6d82f2cf47079e1e9d72f99d89cd7b5029ed0fd5d8b",
+    "https://esm.sh/alpinejs@3.15.0/es2022/dist/cdn.min.mjs": "7a7670efd9bfc003426c2764aa7381e5f6832d13e6e95d330e94450d08a8e60d",
+    "https://esm.sh/cash-dom@8.1.5": "38a48a2fb9d6f8f1a2ece15af539090c7214128a65e9b45a3c7cfa442bc5a56d",
+    "https://esm.sh/cash-dom@8.1.5/denonext/cash-dom.mjs": "e4b7c9965acbdd62f84267cfe4d62c767114bb5581a976e646e79b70fe3f003d",
+    "https://esm.sh/composed-offset-position@0.0.6/es2022/composed-offset-position.mjs": "feaa78dcdf83924d97d9962a960ed8aee30dbc1ade339a6be8a8453b42eaaf9b",
+    "https://esm.sh/composed-offset-position@^0.0.6?target=es2022": "0c4d2783fc768478fa37181201fe56ce4bd78df43a210277f91374d1e97abb45",
+    "https://esm.sh/dompurify@3.1.6": "9f53c39b2a15fd46a524cc7787f4923cc4c38476549bf476562a8c0836cddb23",
+    "https://esm.sh/dompurify@3.1.6/denonext/dompurify.mjs": "80117a61c60c6391eb66c90ba1055e86afb745b33d085f3db550bad1ad4f38df",
+    "https://esm.sh/lit-element@4.2.1/es2022/__lit-element.mjs": "ee4354b5d7fb33b199dd423de34ab70688e00e50b8d84c45324b382d0e6fbdca",
+    "https://esm.sh/lit-element@^4.2.0/lit-element?target=es2022": "138848b585d17fb2033befb52cdc06ddf9b20dfe02cc84db6d9b9ce44c36b81a",
+    "https://esm.sh/lit-html@3.3.1/es2022/async-directive.mjs": "1466bd8a03148c4d211403228348cdc5e9d09fb3820b3fe84db2e58a287ec785",
+    "https://esm.sh/lit-html@3.3.1/es2022/directive-helpers.mjs": "b1904de15055da2769dc0f910c66ac94fd9b1c1548dd4bac4dd54b09663a5c41",
+    "https://esm.sh/lit-html@3.3.1/es2022/directive.mjs": "c22e17dd319b301cb0272554b4b1ee7d87d50fbc1dafcc88a0dca37c74981625",
+    "https://esm.sh/lit-html@3.3.1/es2022/directives/class-map.mjs": "0ceff45840445ca86ee261b98b9153be68177ef783cee1f0c7f0b920d738e45a",
+    "https://esm.sh/lit-html@3.3.1/es2022/directives/if-defined.mjs": "8a93869a10dc53678f468e7cb469a89a2fb5e798257b4ce3c283d479be9d6f1d",
+    "https://esm.sh/lit-html@3.3.1/es2022/directives/live.mjs": "7e250938d8f1ac8bf4bd27f7cfc495dc6610977632070c3fd08349e27488b05c",
+    "https://esm.sh/lit-html@3.3.1/es2022/directives/map.mjs": "6436b0aebc35cf58c96f5f68dcbb807697bb8e407a71c5f3baa790d4a791ead3",
+    "https://esm.sh/lit-html@3.3.1/es2022/directives/range.mjs": "91d95781380cf17586c469edc45ca323c9faec151aa9436c34154af8bc2e6b19",
+    "https://esm.sh/lit-html@3.3.1/es2022/directives/ref.mjs": "317cfbb3d1ea9828d46419850d6c67514074f65c5b03f67f0cc559a199842e98",
+    "https://esm.sh/lit-html@3.3.1/es2022/directives/style-map.mjs": "e751b82f44e97f10cc269904b966f9d3ff44904fa877290b9953349cd3acd53f",
+    "https://esm.sh/lit-html@3.3.1/es2022/directives/unsafe-html.mjs": "abdca9ff00e82c6f5cde5802c507bbcac32d4ca6722e98851d83b275933d71ea",
+    "https://esm.sh/lit-html@3.3.1/es2022/directives/when.mjs": "639bfb784cba63aab98290904a34b2d5b2db8ff5b802c806775d66a9cfcbd968",
+    "https://esm.sh/lit-html@3.3.1/es2022/is-server.mjs": "5039abac9de45d311a39f1fa93e567aab672d1e5feee4a0692dbb1f1fa68e370",
+    "https://esm.sh/lit-html@3.3.1/es2022/lit-html.mjs": "6dbaaacd00bf1512a419c8d01cc2e9cd469ad3f16ed3004c895c9e49dd1d52ad",
+    "https://esm.sh/lit-html@3.3.1/es2022/static.mjs": "d7978fe3ac2f45e55bb82aaa2fec83a7918cefa6daff12e2be736d3dac94b9c1",
+    "https://esm.sh/lit-html@^3.3.0/directive-helpers?target=es2022": "baf4b0b7cb269caa37a9a3baee359a52550e1b0a18972473c0cfb03ce3b0c5b5",
+    "https://esm.sh/lit-html@^3.3.0/directives/class-map?target=es2022": "784c92e339d2c410e1cd94df1bd49148e6c95deb5d80c544ac5a51d120c45b57",
+    "https://esm.sh/lit-html@^3.3.0/directives/if-defined?target=es2022": "5ea1c6e3c2942c00feb841b92da94b68c3f66c113c621acf8eea4acb88e0ca5c",
+    "https://esm.sh/lit-html@^3.3.0/directives/live?target=es2022": "5196afc56ace688e31340807dda9d9c64b4d9ae676c784034216febc82ba01c9",
+    "https://esm.sh/lit-html@^3.3.0/directives/map?target=es2022": "dae6b7e867e1217ba693b36eea579c5dacec9b730e3fe12d3e0cc5cbb1529412",
+    "https://esm.sh/lit-html@^3.3.0/directives/range?target=es2022": "7d69c77514506baa0b38363156c9aedf3cc88ec614bd1d5be6f8323621f53901",
+    "https://esm.sh/lit-html@^3.3.0/directives/ref?target=es2022": "42d0598cbf176aab80a4ee33d6ed7154737c493b56d015e43225398eea1673de",
+    "https://esm.sh/lit-html@^3.3.0/directives/style-map?target=es2022": "6360079f649b39c2c5acab6a27f887fdc02ec74ae66b4ccd47fa52ac8cf170f9",
+    "https://esm.sh/lit-html@^3.3.0/directives/unsafe-html?target=es2022": "3d20596dc32a0f4921cfdfe35ecf1e78075c794d280c305834213e149653df1b",
+    "https://esm.sh/lit-html@^3.3.0/directives/when?target=es2022": "8f3a9600472074fa22197416fccdb1b3594ff374323b0c4999020f6cbb7e5abe",
+    "https://esm.sh/lit-html@^3.3.0/is-server?target=es2022": "25649637aefc2b0a9bf8d4b0610a36fb5013a5eef93b2f28ae517c32135b7eb4",
+    "https://esm.sh/lit-html@^3.3.0/static?target=es2022": "ea60cab261e8751f8bfb61a1bb1220647773f50955e1f48dd270aacf22f50b98",
+    "https://esm.sh/lit-html@^3.3.0?target=es2022": "4af4969ac5ad5260e8f8a494fb1935dbea46ad5baa9d93c15fdfe59fd63879f4",
+    "https://esm.sh/lit@3.3.1/es2022/decorators.mjs": "9946866e82d47555ac15bfccfb477f8f18a96a2c49381470efd8aafec311af59",
+    "https://esm.sh/lit@3.3.1/es2022/directive-helpers.mjs": "a2a8b09f16a5d03392570059becc82e42ca06ef18c5960f1028b860dbeb0d338",
+    "https://esm.sh/lit@3.3.1/es2022/directives/class-map.mjs": "72d9b0e147a7a66455bc6cd226e66732682326b6e4d7204556274f46a76d61d0",
+    "https://esm.sh/lit@3.3.1/es2022/directives/if-defined.mjs": "d015abe045d422000fc8a1731a844b1101b8eb6da80e485d6464fc65c723543b",
+    "https://esm.sh/lit@3.3.1/es2022/directives/live.mjs": "f9895e46617783f9fb04acaa5a7ee3795dd9fd98ef73eb075a497573be571602",
+    "https://esm.sh/lit@3.3.1/es2022/directives/map.mjs": "483bafd73cd06d326da89a53f64c73c35a43d41622d44457264fb7fce8e80f60",
+    "https://esm.sh/lit@3.3.1/es2022/directives/range.mjs": "fa2e2af2456c825737a985ebac50086cdbb57199dd79b72645eeeaf6521274db",
+    "https://esm.sh/lit@3.3.1/es2022/directives/ref.mjs": "6f65948617dda963949ea767e903f0ab0e65106c57364d3f7101669863716c7f",
+    "https://esm.sh/lit@3.3.1/es2022/directives/style-map.mjs": "a1adcf358b83ff981d3df58b0af766ee6eeaeb5f4bafc2dfa3e9e200e6b9ab9d",
+    "https://esm.sh/lit@3.3.1/es2022/directives/unsafe-html.mjs": "8d7c805164bae4bd729ab19e321031f65a9c7c10c0333cca379d0b511d3ae4fe",
+    "https://esm.sh/lit@3.3.1/es2022/directives/when.mjs": "73b80c30057227fa89378a64559cb59e5f23f09f55748c0c98eb050f1961785c",
+    "https://esm.sh/lit@3.3.1/es2022/lit.mjs": "a9450b5276e3124189576ded62f399d7b5c8d63a4eb0b3ffc0bc0959d9b70ad2",
+    "https://esm.sh/lit@3.3.1/es2022/static-html.mjs": "49bb0e84ca35b5440f15294c794752cd604c04f72f7cf7c99da6cd0750e33186",
+    "https://esm.sh/lit@^3.2.1/decorators?target=es2022": "4c7440cdbe7d38a7f9b1ded1ec860ab4aafbc51147599d3df6a5aa7cb54240e4",
+    "https://esm.sh/lit@^3.2.1/directive-helpers?target=es2022": "309740665575db2300ca0368bb6c9a31700c2e699f33772a7f0a36ced52f13c9",
+    "https://esm.sh/lit@^3.2.1/directives/class-map?target=es2022": "dd4f37eddf8aa8cc60a4ed2541dcb0f76e1572f44d01456fe9281b8d578d0fb5",
+    "https://esm.sh/lit@^3.2.1/directives/if-defined?target=es2022": "1b115ad346580f8fdc2aae654e63e422c267d87632273eb416dae3bc5a717e3d",
+    "https://esm.sh/lit@^3.2.1/directives/live?target=es2022": "016a257b2cf334147f01f515cb93b9ac235e857fbcef5696b6f0948b1d1c7f74",
+    "https://esm.sh/lit@^3.2.1/directives/map?target=es2022": "20ecb60cca0c65cda26ce8f34b84ae157ac3ff7888b2a2a8a34a88b99c909984",
+    "https://esm.sh/lit@^3.2.1/directives/range?target=es2022": "5871e00c903796d42a88a144d400a6d60e1f9c9e546bcbe5d0efb47835606a68",
+    "https://esm.sh/lit@^3.2.1/directives/ref?target=es2022": "d4451bf4f97fa3f0ed7dfb0a682ad809cc638ed6574ad4ec744a402a19fc0248",
+    "https://esm.sh/lit@^3.2.1/directives/style-map?target=es2022": "c86c43e037e22daa53631aeaa1910dd7330112e84dd772abcb05a8d0f6361ea1",
+    "https://esm.sh/lit@^3.2.1/directives/unsafe-html?target=es2022": "101de73a6315dbc2c584c3d796eb7b17fd2daa8bb9ef9f2f64f34209d0910f9a",
+    "https://esm.sh/lit@^3.2.1/directives/when?target=es2022": "b48f9b3790d29039fb42068141f0b3db6c59833638a34bace6687e5abbaab522",
+    "https://esm.sh/lit@^3.2.1/static-html?target=es2022": "0bce1fd7879e0130c8a4b6632b418019b83cf481ad89116b02c4ebf7d9087851",
+    "https://esm.sh/lit@^3.2.1?target=es2022": "305bc8ec0d5577806887281d707f0e14aa16bec7d65b609aff4d4d892dec5837",
+    "https://esm.sh/qr-creator@1.0.0/es2022/qr-creator.mjs": "cb614680ba8ddf4f68045c12b62a0b1d5e5d9f92ad6f92a6e6442627aedfba9f",
+    "https://esm.sh/qr-creator@^1.0.0?target=es2022": "0e77f31b72f5bcda040eb24f2b8b280669bd3a11ccf9235d826d4cde3a824d57"
+  }
+}

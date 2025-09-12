@@ -1,0 +1,18 @@
+[tasks.build]
+run = """
+  mkdir -p dist
+  # we don't want to bundle everything!
+  deno bundle print.ts -o dist/print.js --platform=browser --minify --packages=external --inline-imports=false
+  wc -c dist/print.js
+"""
+
+[tasks.check]
+run = """
+  deno check print.ts
+"""
+
+[tasks.copy]
+depends = ["build"]
+run = """
+  (echo -n 'javascript:'; cat dist/print.js) | pbcopy
+"""

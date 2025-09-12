@@ -1,0 +1,6 @@
+{
+  "lib": ["deno.window"],
+  "compilerOptions": {
+    "lib": ["esnext", "dom", "deno.ns"]
+  }
+}
