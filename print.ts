@@ -29,10 +29,17 @@ body{font-family:system-ui,-apple-system,BlinkMacSystemFont,sans-serif;line-heig
 main{
  font-size:var(--fs);
  figure{
-  float:right;clear:right;margin:0 0 1em 2em;max-width:var(--imgw);break-inside:avoid;
+  break-inside:avoid;
   img{max-width:100%;border:1px solid #eee}
   p{margin-top:0}
   figcaption{font-size:0.7em;line-height:1.4}
+ }
+ figure.side{
+  float:right;clear:right;margin:1em 0 1em 2em;max-width:var(--imgw)
+ }
+ figure.wide{
+  margin:1em auto;text-align:center;max-width:70%;
+  img{max-height:3cm}
  }
  .wrap{
   clear:both;
@@ -77,9 +84,25 @@ main{
   // Remove lazy loading and width/height
   $("img").removeAttr("loading width height")
 
+  // Handle wide images (>2:1 aspect ratio)
+  let checkImageRatio = (img: HTMLImageElement) => {
+    $(img)
+      .closest("figure")
+      .addClass(img.naturalWidth / img.naturalHeight > 2 ? "wide" : "side")
+  }
+
+  $("figure img").each((_, img) => {
+    let htmlImg = img as HTMLImageElement
+    if (htmlImg.complete) {
+      checkImageRatio(htmlImg)
+    } else {
+      $(img).one("load error", () => checkImageRatio(htmlImg))
+    }
+  })
+
   // Bind images to their preceding paragraphs
   $("#wrap").on("click", () =>
-    $("p+figure").each((_, fig) =>
+    $("p+figure.side").each((_, fig) =>
       $(fig).add($(fig).prev()).wrapAll("<div class=wrap>")
     )
   )

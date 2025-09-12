@@ -16,3 +16,6 @@ depends = ["build"]
 run = """
   (echo -n 'javascript:'; cat dist/print.js) | pbcopy
 """
+
+[tools]
+deno = "2.5.0"
