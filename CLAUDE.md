@@ -1,0 +1,1 @@
+- all page processing logic must be in print.tsx, no logic is allowed in cli.ts, cli.ts must import html processing from print.tsx

@@ -1,12 +1,13 @@
 [tasks.build]
 run = """
   mkdir -p dist
-  deno bundle print.ts -o dist/print.js --platform=browser --minify
+  deno bundle print.tsx -o dist/print.js --platform=browser --minify
+  cp styles.css dist/
 """
 
 [tasks.check]
 run = """
-  deno check print.ts
+  deno check *.ts *.tsx
 """
 
 [tasks.deploy]

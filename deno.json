@@ -1,6 +1,21 @@
 {
-  "lib": ["deno.window"],
   "compilerOptions": {
-    "lib": ["esnext", "dom", "deno.ns"]
+    "types": ["@types/react", "@types/react-dom"],
+    "lib": ["dom", "dom.iterable", "deno.ns"],
+    "jsx": "react-jsx",
+    "jsxImportSource": "react"
+  },
+  "imports": {
+    "@mozilla/readability": "npm:@mozilla/readability@^0.6.0",
+    "@mantine/core": "npm:@mantine/core@^8.3.1",
+    "@mantine/hooks": "npm:@mantine/hooks@^8.3.1",
+    "@types/dompurify": "npm:@types/dompurify@^3.2.0",
+    "@types/react": "npm:@types/react@^19.1.13",
+    "@types/react-dom": "npm:@types/react-dom@^19.1.9",
+    "cash-dom": "npm:cash-dom@^8.1.5",
+    "dompurify": "npm:dompurify@^3.2.6",
+    "react": "npm:react@^19.1.1",
+    "react-dom": "npm:react-dom@^19.1.1",
+    "react-shadow": "npm:react-shadow@^20.6.0"
   }
 }

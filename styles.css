@@ -1,14 +1,19 @@
-body {
+main {
   font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
   line-height: 1.5;
-}
 
-main {
+  padding: var(--pad);
   font-size: var(--fs);
+  max-width: 44rem;
+
   figure {
     break-inside: avoid;
+    overflow: hidden;
     img {
+      display: block;
       max-width: 100%;
+      width: 100%;
+      height: auto;
       border: 1px solid #eee;
     }
     p {
@@ -45,8 +50,18 @@ main {
   break-inside: avoid;
 }
 
+@media screen {
+  main {
+    /* Padding for the controls panel */
+    margin: 50px auto 0 auto;
+  }
+}
+
 @media print {
-  sl-card {
+  main {
+    margin: 0 auto;
+  }
+  #controls {
     display: none;
   }
 }
