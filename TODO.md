@@ -1,0 +1,10 @@
+- delete any element by tapping on it
+- size and side/wide per image
+- author (where available) and date
+- use paged.js at least so that we would get break-after:avoid (for headings) and break-inside:avoid (which currently doesn't work for images)
+- print button directly in the toolbar
+- lighten/enhance images
+- 100% image width currently doesn't work
+- draw the binding line (it also currently doesn't work)
+- inside/outside margins should be different (inside/left should be bigger)
+- remove colors from links and make the link decorations very subtle
