@@ -1,9 +1,7 @@
 [tasks.build]
 run = """
   mkdir -p dist
-  # we don't want to bundle everything!
-  deno bundle print.ts -o dist/print.js --platform=browser --minify --packages=external --inline-imports=false
-  wc -c dist/print.js
+  deno bundle print.ts -o dist/print.js --platform=browser --minify
 """
 
 [tasks.check]
@@ -11,10 +9,20 @@ run = """
   deno check print.ts
 """
 
-[tasks.copy]
+[tasks.deploy]
 depends = ["build"]
 run = """
-  (echo -n 'javascript:'; cat dist/print.js) | pbcopy
+  vercel build --prod
+  vercel deploy --prebuilt --prod
+"""
+
+[tasks.copy]
+depends = ["deploy"]
+run = """
+  # LINK="$(vercel ls --environment=production 2>/dev/null | rg 'https://[^ ]+' -o | uniq | head -n 1)/print.js"
+  LINK="https://print-sooty.vercel.app/print.js"
+  echo ${LINK}
+  echo "javascript:(() => import('${LINK}'))()" | pbcopy
 """
 
 [tools]

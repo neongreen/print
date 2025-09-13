@@ -1,3 +1,4 @@
+// deno-lint-ignore-file
 // deno-lint-ignore-file prefer-const
 
 import { type Selector } from "https://esm.sh/cash-dom@8.1.5/dist/cash.d.ts"
@@ -24,31 +25,8 @@ import { type Selector } from "https://esm.sh/cash-dom@8.1.5/dist/cash.d.ts"
   document.documentElement.innerHTML = `
 <head><meta charset=utf-8>
 <link rel="stylesheet" href="https://esm.sh/@shoelace-style/shoelace@2.20.1/cdn/themes/light.css">
-<style>
-body{font-family:system-ui,-apple-system,BlinkMacSystemFont,sans-serif;line-height:1.5}
-main{
- font-size:var(--fs);
- figure{
-  break-inside:avoid;
-  img{max-width:100%;border:1px solid #eee}
-  p{margin-top:0}
-  figcaption{font-size:0.7em;line-height:1.4}
- }
- figure.side{
-  float:right;clear:right;margin:1em 0 1em 2em;max-width:var(--imgw)
- }
- figure.wide{
-  margin:1em auto;text-align:center;max-width:70%;
-  img{max-height:3cm}
- }
- .wrap{
-  clear:both;
-  figure{clear:none}
- }
-}
-.keepP p{break-inside:avoid}
-@media print{sl-card{display:none}}
-</style></head>
+<link rel="stylesheet" href="${import.meta.url}/../print.css">
+</head>
 
 <body x-data="{fs:16,pad:16,iw:30,bind:10,kp:true}" x-bind:style="'--fs:'+fs+'px;--pad:'+pad+'px;--imgw:'+iw+'%;--bind:'+bind+'mm'">
 <div style="max-width:44rem;margin:0 auto;padding:var(--pad)">
