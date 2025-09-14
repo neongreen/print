@@ -26,5 +26,16 @@ run = """
   echo "javascript:(() => import('${LINK}'))()" | pbcopy
 """
 
+[tasks.build-extension]
+run = """
+  cd ext/Print
+  xcodebuild -scheme "Print (macOS)" -configuration Debug build
+
+  # Copy the built extension to ext/dist for easy access
+  mkdir -p ../dist
+  cp -R ~/Library/Developer/Xcode/DerivedData/Print-*/Build/Products/Debug/Print.app ../dist/
+  echo "Extension built and copied to ext/dist/Print.app"
+"""
+
 [tools]
 deno = "2.5.0"
