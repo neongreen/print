@@ -111,12 +111,8 @@
 			membershipExceptions = (
 				Resources/_locales,
 				Resources/background.js,
-				Resources/content.js,
 				Resources/images,
 				Resources/manifest.json,
-				Resources/popup.css,
-				Resources/popup.html,
-				Resources/popup.js,
 				SafariWebExtensionHandler.swift,
 			);
 			target = 9A91B1FF2E771B7C0047F761 /* Print Extension (iOS) */;
@@ -126,12 +122,8 @@
 			membershipExceptions = (
 				Resources/_locales,
 				Resources/background.js,
-				Resources/content.js,
 				Resources/images,
 				Resources/manifest.json,
-				Resources/popup.css,
-				Resources/popup.html,
-				Resources/popup.js,
 				SafariWebExtensionHandler.swift,
 			);
 			target = 9A91B2092E771B7C0047F761 /* Print Extension (macOS) */;

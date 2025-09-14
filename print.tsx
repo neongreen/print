@@ -28,7 +28,9 @@ function PrintView({ content }: { content: { title: string; html: string } }) {
   return (
     <>
       {/* idk why but i have to load bundled styles (mantine) here */}
-      <style>{`@import "${import.meta.url}/../print.css";`}</style>
+      <style>{`@import "${
+        new URL("print.css", import.meta.url).href
+      }";`}</style>
 
       <MantineProvider>
         <Controls
@@ -48,7 +50,9 @@ function PrintView({ content }: { content: { title: string; html: string } }) {
       </MantineProvider>
 
       <root.div>
-        <style>{`@import "${import.meta.url}/../styles.css";`}</style>
+        <style>{`@import "${
+          new URL("styles.css", import.meta.url).href
+        }";`}</style>
         <main
           className={kp ? "keepP" : ""}
           style={cssVars}

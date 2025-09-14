@@ -8,3 +8,4 @@
 - draw the binding line (it also currently doesn't work)
 - inside/outside margins should be different (inside/left should be bigger)
 - remove colors from links and make the link decorations very subtle
+- actually publish the extension so that i can use it on iphone (requires $99/year fee)

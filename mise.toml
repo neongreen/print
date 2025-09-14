@@ -27,14 +27,37 @@ run = """
 """
 
 [tasks.build-extension]
+depends = ["build"]
 run = """
+  # Copy print assets to extension resources
+  cp dist/print.js "ext/Print/Shared (Extension)/Resources/"
+  cp dist/print.css "ext/Print/Shared (Extension)/Resources/"
+  cp dist/styles.css "ext/Print/Shared (Extension)/Resources/"
+
   cd ext/Print
   xcodebuild -scheme "Print (macOS)" -configuration Debug build
 
   # Copy the built extension to ext/dist for easy access
   mkdir -p ../dist
   cp -R ~/Library/Developer/Xcode/DerivedData/Print-*/Build/Products/Debug/Print.app ../dist/
+
+  # Verify print.js is included in the built extension
+  EXTENSION_RESOURCES="../dist/Print.app/Contents/PlugIns/Print Extension.appex/Contents/Resources/"
+  if [ -f "$EXTENSION_RESOURCES/print.js" ]; then
+    echo "✅ print.js found in built extension ($(wc -c < "$EXTENSION_RESOURCES/print.js" | tr -d ' ') bytes)"
+  else
+    echo "❌ ERROR: print.js not found in built extension"
+    exit 1
+  fi
+
   echo "Extension built and copied to ext/dist/Print.app"
+"""
+
+[tasks.lint-extension]
+tools.node = "latest"
+tools."npm:web-ext" = "latest"
+run = """
+  web-ext lint --source-dir "ext/Print/Shared (Extension)/Resources"
 """
 
 [tools]
